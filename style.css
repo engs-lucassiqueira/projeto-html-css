@@ -1,0 +1,22 @@
+body {
+background-color: #3464a3;
+font-family: Arial, sans-serif;
+text-align: center;
+}
+
+h1 {
+color: #1e3a8a;
+}
+
+button {
+background-color: #4d0000;
+color: rgb(0, 0, 0);
+border: none;
+padding: 10px 20px;
+border-radius: 8px;
+cursor: pointer;
+}
+
+button:hover {
+background-color: #ffffff;
+}
